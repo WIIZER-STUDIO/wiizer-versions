@@ -1,0 +1,22 @@
+{
+  "_comment": "Manifeste des versions Wiizer Studio. A publier sur GitHub raw (repo public), et a EDITER a chaque release : monte le champ 'version' de la ressource concernee. Le champ 'download' est le lien affiche dans la console serveur (ton Keymaster / portal.cfx.re / Tebex).",
+  "_manifest_url": "https://raw.githubusercontent.com/Wiizer-Studio/wiizer-versions/main/versions.json",
+  "resources": {
+    "wiizer_Core": {
+      "version": "1.1.0",
+      "download": "https://portal.cfx.re/assets/granted-assets"
+    },
+    "wiizer_Chat": {
+      "version": "2.0.0",
+      "download": "https://portal.cfx.re/assets/granted-assets"
+    },
+    "wiizer_LoadingScreen": {
+      "version": "1.0.0",
+      "download": "https://portal.cfx.re/assets/granted-assets"
+    },
+    "wiizer_Radial": {
+      "version": "1.0.0",
+      "download": "https://portal.cfx.re/assets/granted-assets"
+    }
+  }
+}
